@@ -1,6 +1,6 @@
 {
-  "stop": false,
-  "stop_message": "本软件已停止使用",
+  "stop": true,
+  "stop_message": "本软件即日起暂停使用，恢复时间另行通知。\n感谢您的支持与理解。",
   "latest_version": 18,
   "min_version": 0,
   "update_url": "https://drive.uc.cn/s/87cfbbe86e054",
