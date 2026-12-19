@@ -1,5 +1,5 @@
 {
-  "stop": false,
+  "stop": true,
   "stop_message": "本软件即日起暂停使用，恢复时间另行通知。\n感谢您的支持与理解。",
   "latest_version": 24,
   "min_version": 0,
